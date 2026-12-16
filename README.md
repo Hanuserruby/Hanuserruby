@@ -30,10 +30,11 @@ Saat ini saya juga tertarik dan sedang belajar bidang **cyber security**.
 
 ## 🔐 Sedang Dipelajari
 
-- **Cyber security** — dasar keamanan sistem, keamanan web, dan praktik pengembangan yang aman.
+- **Cyber security** dasar keamanan sistem, keamanan web, dan praktik pengembangan yang aman.
 
 ---
 
 ## 📫 Kontak
 
 - GitHub: [github.com/Hanuserruby](https://github.com/Hanuserruby)
+- Email: hanandhilmi@gmail.com
