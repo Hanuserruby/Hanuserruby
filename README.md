@@ -12,7 +12,7 @@ Saat ini saya juga tertarik dan sedang belajar bidang **cyber security**.
 ## 🛠️ Tools & Teknologi
 
 **Bahasa**  
-`JavaScript` `Go` `Java` `SQL` `HTML` `CSS`
+`JavaScript` `Go` `Java`
 
 **Frontend**  
 `React` `React Router`
