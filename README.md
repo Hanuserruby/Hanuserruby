@@ -15,13 +15,13 @@ Saat ini saya juga tertarik dan sedang belajar bidang **cyber security**.
 `JavaScript` `Go` `Java`
 
 **Frontend**  
-`React` `React Router`
+`HTML` `React`
 
 **Backend**  
 `Node.js` `Prisma` `REST API` `Go net/http` `database/sql` `Java Swing` `JDBC`
 
 **Database**  
-`MySQL` `MariaDB` `phpMyAdmin`
+`MySQL` `MariaDB`
 
 **Tools**  
 `Git` `GitHub` `NetBeans`
