@@ -1,4 +1,4 @@
-# Hi, I'm Hancihuy 👋
+# Hi, I'm Hanan 👋
 
 **GitHub:** [@Hanuserruby](https://github.com/Hanuserruby)  
 📍 Indonesia · 🎓 Universitas Negeri Semarang
